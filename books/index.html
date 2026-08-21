@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Catalog — Books &amp; Journals</title>
+<meta name="description" content="A catalog of books and journal entries.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;1,9..144,500&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!--
+  ============================================================
+  HOW TO EDIT THIS SITE
+  ============================================================
+  1. Replace "[Your Name]" everywhere with your real name/pen name.
+  2. In the CATALOG section below, duplicate a .card block for each
+     book you have. Update the call number, title, tag, blurb, and
+     the KDP link (href="...").
+  3. In the LEDGER section, duplicate a .entry row for each journal
+     piece. Update the date, title, outlet name, and the link to
+     wherever it was published.
+  4. See README.md for how to deploy this to Netlify.
+  ============================================================
+-->
+
+<div class="grain"></div>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top">[Your Name]</a>
+    <nav class="site-nav">
+      <a href="#catalog">Catalog</a>
+      <a href="#ledger">Journal</a>
+      <a href="#about">About</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ================= HERO ================= -->
+  <section class="hero wrap">
+    <p class="eyebrow">A READING ROOM, KEPT IN ORDER</p>
+    <h1 class="hero-title">The&nbsp;Catalog</h1>
+    <p class="hero-sub">
+      Every book I've published and every essay set loose in the world,
+      filed like a librarian would file them — by number, not by noise.
+    </p>
+    <div class="hero-links">
+      <a href="#catalog" class="pull-tab">Browse the books ↓</a>
+      <a href="#ledger" class="pull-tab pull-tab--muted">Read the journal ↓</a>
+    </div>
+  </section>
+
+  <!-- ================= CATALOG ================= -->
+  <section id="catalog" class="catalog wrap">
+    <div class="section-head">
+      <p class="section-label">I — THE CATALOG</p>
+      <h2 class="section-title">Books in print</h2>
+      <p class="section-note">Filed 001–099 · click a card to buy on KDP</p>
+    </div>
+
+    <div class="card-grid">
+
+      <!-- Duplicate this .card block for every book -->
+      <a class="card" href="https://www.amazon.com/dp/REPLACE_WITH_ASIN" target="_blank" rel="noopener">
+        <div class="card-top">
+          <span class="call-number">001.SF</span>
+          <span class="stamp">KDP</span>
+        </div>
+        <h3 class="card-title">The Weight of Small Rooms</h3>
+        <p class="card-tag">Novel · Literary Fiction</p>
+        <p class="card-blurb">
+          A family sells the house they can't afford to keep and can't
+          afford to leave. Three siblings, one summer, and every door
+          they've been avoiding.
+        </p>
+        <span class="card-cta">Buy on KDP →</span>
+      </a>
+
+      <a class="card" href="https://www.amazon.com/dp/REPLACE_WITH_ASIN" target="_blank" rel="noopener">
+        <div class="card-top">
+          <span class="call-number">002.NF</span>
+          <span class="stamp">KDP</span>
+        </div>
+        <h3 class="card-title">Field Notes on Leaving</h3>
+        <p class="card-tag">Essay Collection · Nonfiction</p>
+        <p class="card-blurb">
+          Twelve essays on departures — from countries, careers, and
+          people — written from the middle of each one, not the end.
+        </p>
+        <span class="card-cta">Buy on KDP →</span>
+      </a>
+
+      <a class="card" href="https://www.amazon.com/dp/REPLACE_WITH_ASIN" target="_blank" rel="noopener">
+        <div class="card-top">
+          <span class="call-number">003.PO</span>
+          <span class="stamp">KDP</span>
+        </div>
+        <h3 class="card-title">Low Tide, No Moon</h3>
+        <p class="card-tag">Poetry</p>
+        <p class="card-blurb">
+          A slim book of night poems — coastal towns, insomnia, and
+          the particular quiet of 3 a.m.
+        </p>
+        <span class="card-cta">Buy on KDP →</span>
+      </a>
+
+      <!-- /Duplicate above for more books -->
+
+    </div>
+  </section>
+
+  <!-- ================= LEDGER (JOURNALS) ================= -->
+  <section id="ledger" class="ledger wrap">
+    <div class="section-head">
+      <p class="section-label">II — THE LEDGER</p>
+      <h2 class="section-title">Journal entries</h2>
+      <p class="section-note">Essays &amp; stories published elsewhere, logged by date</p>
+    </div>
+
+    <div class="entry-list">
+
+      <!-- Duplicate this .entry block for every journal piece -->
+      <a class="entry" href="https://example-journal.com/your-piece" target="_blank" rel="noopener">
+        <span class="entry-date">2026 · 07</span>
+        <span class="entry-title">On Learning to Sit Still</span>
+        <span class="entry-outlet">The Kenyon Review</span>
+        <span class="entry-go">Read →</span>
+      </a>
+
+      <a class="entry" href="https://example-journal.com/your-piece" target="_blank" rel="noopener">
+        <span class="entry-date">2026 · 03</span>
+        <span class="entry-title">A Short History of Borrowed Kitchens</span>
+        <span class="entry-outlet">Longreads</span>
+        <span class="entry-go">Read →</span>
+      </a>
+
+      <a class="entry" href="https://example-journal.com/your-piece" target="_blank" rel="noopener">
+        <span class="entry-date">2025 · 11</span>
+        <span class="entry-title">Notes from the Departures Lounge</span>
+        <span class="entry-outlet">Catapult</span>
+        <span class="entry-go">Read →</span>
+      </a>
+
+      <!-- /Duplicate above for more entries -->
+
+    </div>
+  </section>
+
+  <!-- ================= ABOUT ================= -->
+  <section id="about" class="about wrap">
+    <div class="section-head">
+      <p class="section-label">III — THE CARD</p>
+      <h2 class="section-title">About [Your Name]</h2>
+    </div>
+    <p class="about-text">
+      Write two or three sentences here about who you are, what you write,
+      and where readers can find more of you. Keep it plain — the books
+      and essays above are doing the actual talking.
+    </p>
+    <div class="about-links">
+      <a href="mailto:you@example.com">Email</a>
+      <a href="https://instagram.com/yourhandle" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://amazon.com/author/yourname" target="_blank" rel="noopener">Amazon Author Page</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer wrap">
+  <p>© <span id="year"></span> [Your Name]. Filed with care.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

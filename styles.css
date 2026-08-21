@@ -1,0 +1,147 @@
+:root {
+  --paper: #EDE7DA;
+  --ink: #24221E;
+  --ink-soft: #5B564C;
+  --brass: #A87A2A;
+  --books-accent: #6B2737;
+  --culinary-accent: #B5651D;
+  --rule: rgba(36, 34, 30, 0.22);
+
+  --display: 'Fraunces', serif;
+  --body: 'Source Serif 4', serif;
+  --mono: 'IBM Plex Mono', monospace;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--body);
+  -webkit-font-smoothing: antialiased;
+  min-height: 100vh;
+  display: flex;
+}
+
+.grain {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 999;
+  opacity: 0.045;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+.wrap {
+  max-width: 880px;
+  margin: 0 auto;
+  padding: 0 28px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.hero {
+  padding: 96px 0 56px;
+}
+.eyebrow {
+  font-family: var(--mono);
+  font-size: 0.78rem;
+  letter-spacing: 0.16em;
+  color: var(--brass);
+  margin: 0 0 18px;
+}
+.hero-title {
+  font-family: var(--display);
+  font-weight: 500;
+  font-size: clamp(2.6rem, 7vw, 4.2rem);
+  line-height: 1.03;
+  margin: 0 0 16px;
+  letter-spacing: -0.01em;
+}
+.hero-sub {
+  font-size: 1.1rem;
+  color: var(--ink-soft);
+  margin: 0;
+}
+
+.directory {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  padding-bottom: 90px;
+  flex-grow: 1;
+}
+
+.tile {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  text-decoration: none;
+  color: var(--ink);
+  background: #F8F3E6;
+  border: 1px solid var(--rule);
+  border-top: 4px solid var(--books-accent);
+  border-radius: 3px;
+  padding: 28px 24px 24px;
+  min-height: 260px;
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+.tile--culinary { border-top-color: var(--culinary-accent); }
+
+.tile:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 28px rgba(36,34,30,0.14);
+}
+
+.tile-number {
+  font-family: var(--mono);
+  font-size: 0.85rem;
+  color: var(--ink-soft);
+}
+
+.tile-title {
+  font-family: var(--display);
+  font-weight: 500;
+  font-size: 1.9rem;
+  margin: 10px 0 10px;
+}
+
+.tile-desc {
+  font-size: 0.98rem;
+  color: var(--ink-soft);
+  margin: 0;
+}
+
+.tile-enter {
+  font-family: var(--mono);
+  font-size: 0.82rem;
+  margin-top: 22px;
+  color: var(--ink);
+}
+.tile--books:hover .tile-enter { color: var(--books-accent); }
+.tile--culinary:hover .tile-enter { color: var(--culinary-accent); }
+
+.site-footer {
+  border-top: 1px solid var(--rule);
+  padding: 22px 0 40px;
+  font-family: var(--mono);
+  font-size: 0.75rem;
+  color: var(--ink-soft);
+}
+
+@media (max-width: 640px) {
+  .directory { grid-template-columns: 1fr; }
+  .hero { padding: 64px 0 40px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; }
+}
+
+a:focus-visible {
+  outline: 2px solid var(--brass);
+  outline-offset: 2px;
+}

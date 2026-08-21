@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ourrootsbiz</title>
+<meta name="description" content="Ourrootsbiz — a small directory of ventures.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;1,9..144,500&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;1,8..60,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!--
+  ============================================================
+  HOW TO EDIT THIS PAGE
+  ============================================================
+  This is the root homepage for ourrootsbiz.com. It's just a
+  directory pointing to each venture's own site:
+    /books/     -> the book & journal catalog
+    /culinary/  -> the culinary venture landing page
+
+  To add a THIRD venture later:
+  1. Create a new folder at the root, e.g. /travel/, with its
+     own index.html, styles.css, script.js.
+  2. Duplicate a .tile block below, update the number, title,
+     description, and href="/your-folder/".
+  ============================================================
+-->
+
+<div class="grain"></div>
+
+<main class="wrap">
+  <header class="hero">
+    <p class="eyebrow">OURROOTSBIZ</p>
+    <h1 class="hero-title">A few things<br>we're building.</h1>
+    <p class="hero-sub">Pick a venture below.</p>
+  </header>
+
+  <section class="directory">
+
+    <a class="tile tile--books" href="/books/">
+      <span class="tile-number">01</span>
+      <div class="tile-body">
+        <h2 class="tile-title">Books</h2>
+        <p class="tile-desc">Published books and journal entries, catalogued with links to where you can buy or read them.</p>
+      </div>
+      <span class="tile-enter">Enter →</span>
+    </a>
+
+    <a class="tile tile--culinary" href="/culinary/">
+      <span class="tile-number">02</span>
+      <div class="tile-body">
+        <h2 class="tile-title">Culinary</h2>
+        <p class="tile-desc">A kitchen venture — recipes, offerings, and what's cooking next.</p>
+      </div>
+      <span class="tile-enter">Enter →</span>
+    </a>
+
+  </section>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> Ourrootsbiz.</p>
+  </footer>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
